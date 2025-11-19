@@ -16,7 +16,7 @@ public class Clinica {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long identificador;       // PK
+    private Long identificador;
 
     @Column(nullable = false, length = 120)
     private String nombre;
